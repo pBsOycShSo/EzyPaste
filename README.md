@@ -38,10 +38,9 @@ Visit the [Releases page](https://github.com/pBsOycShSo/EzyPaste/releases) to do
 - **Lightweight** – Designed for convenient everyday use.
 
 ## Screenshots
-
-<!-- Add screenshots of the application here -->
-
-![EzyPaste Interface](assets/screenshot.png)
+![EzyPaste Interface](assets/screenshot_1.png)
+<br/>
+![EzyPaste Interface](assets/screenshot_2.png)
 
 ## Built With
 
